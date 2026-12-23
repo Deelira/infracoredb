@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="InfraCore — managed PostgreSQL database infrastructure with daily backups, an automatic reserve copy and assisted integration. Plans from US$ 30/mo.">
+<meta name="description" content="InfraCore — managed PostgreSQL database infrastructure with daily backups, an automatic reserve copy Plans from US$ 30/mo.">
 <title>InfraCore — Managed PostgreSQL Database</title>
 <style>
 :root{--bg:#061211;--panel:#0b2222;--panel2:#0d2b2b;--line:rgba(62,230,196,.18);--acc:#3ee6c4;--txt:#eef7f4;--mut:#a8c4bd;--dim:#8fb3aa}
@@ -86,10 +86,6 @@ th{color:var(--dim);font-weight:600}
 td.c,th.c{text-align:center}
 td.dim{color:var(--dim)}
 .btn-full{display:block;width:100%;margin-top:20px;padding:16px;font-size:16px}
-.integracao{background:var(--panel);border:1px solid rgba(62,230,196,.25);border-radius:18px;padding:24px;margin-top:18px;color:#c4dcd5;line-height:1.6}
-.integracao h3{margin:0 0 6px;color:var(--txt)}
-.integracao label{display:block;margin:10px 0;cursor:pointer}
-#totalIntegracao{font-weight:800;color:var(--txt);margin:10px 0 0}
 .nota{text-align:center;color:var(--dim);font-size:13px;line-height:1.65;margin:20px auto 0;max-width:760px}
 /* faq */
 .faq{max-width:760px;margin:32px auto 0}
@@ -137,7 +133,7 @@ footer{border-top:1px solid rgba(62,230,196,.12);margin-top:64px;padding:44px 0 
 <a class="btn btn-acc" href="#pricing">See plans — from US$ 30/mo</a>
 <a class="btn btn-ghost" href="#how">How it works</a>
 </div>
-<p class="hero-note">Pix or card · Cancel anytime · No cancellation fee</p>
+<p class="hero-note">Credit card · Cancel anytime · No cancellation fee</p>
 
 <div class="trust">
 <div><b>Daily backups</b><span>Automatic, with 7-day retention</span></div>
@@ -168,8 +164,8 @@ footer{border-top:1px solid rgba(62,230,196,.12);margin-top:64px;padding:44px 0 
 <h2 class="sec">Live in three steps</h2>
 <p class="sec-sub">No rebuild, no downtime window to plan around. We handle the migration and test everything before the switch.</p>
 <div class="steps">
-<div class="step"><div class="n">STEP 01</div><h3>Choose your plan</h3><p>Pick the memory your system needs and subscribe by Pix or card. One monthly charge, detailed invoice by email.</p></div>
-<div class="step"><div class="n">STEP 02</div><h3>We integrate &amp; migrate</h3><p>Our team connects InfraCore to your existing system, migrates your data and validates everything before going live.</p></div>
+<div class="step"><div class="n">STEP 01</div><h3>Choose your plan</h3><p>Pick the memory your system needs and subscribe by credit card. One monthly charge, detailed invoice by email.</p></div>
+<div class="step"><div class="n">STEP 02</div><h3>We set it up for you</h3><p>Our team provisions your database, turns on daily backups and the automatic reserve copy, and validates everything before going live.</p></div>
 <div class="step"><div class="n">STEP 03</div><h3>You ship, we operate</h3><p>Backups, reserve copy and capacity are handled for you. You focus on your product — we keep the data layer up.</p></div>
 </div>
 </section>
@@ -199,26 +195,31 @@ footer{border-top:1px solid rgba(62,230,196,.12);margin-top:64px;padding:44px 0 
 <button class="btn btn-acc btn-full" id="abrir">Subscribe now</button>
 </div>
 
-<div class="integracao">
-<h3>Was your system built by us?</h3>
-<label><input type="radio" name="integracao" value="0" checked> Yes — integration included</label>
-<label><input type="radio" name="integracao" value="349"> No — I need my system integrated (+ R$ 349, or R$ 175 on Performance)</label>
-<p id="totalIntegracao"></p>
-</div>
-
-<p class="nota">A detailed invoice is sent to your registered email on the billing date. One monthly charge by Pix or card, with 60 active hours included. Usage beyond the included hours is billed at US$ 0.35/hour, capped at +50% of your monthly plan, with a heads-up when you reach 80% of the included hours. Cancel anytime, no cancellation fee. Usage tracking and invoicing are handled with our team's assistance.</p>
+<p class="nota">A detailed invoice is sent to your registered email on the billing date. One monthly charge by credit card, with 60 active hours included. Usage beyond the included hours is billed at US$ 0.35/hour, capped at +50% of your monthly plan, with a heads-up when you reach 80% of the included hours. Cancel anytime, no cancellation fee. Usage tracking and invoicing are handled with our team's assistance.</p>
 </section>
 
 <section id="faq">
 <div class="eyebrow">FAQ</div>
 <h2 class="sec">Frequently asked questions</h2>
 <div class="faq">
-<details><summary>Do I need to rebuild my system?</summary><p>No. We integrate the database with the system you already have, migrate your data and test everything before the switch.</p></details>
-<details><summary>How do I pay?</summary><p>Pix or card, one monthly charge. Overage applies only beyond the included active hours, and it is capped at +50% of your plan.</p></details>
+<details><summary>How do I pay?</summary><p>One monthly charge by credit card. Overage applies only beyond the included active hours, and it is capped at +50% of your plan.</p></details>
 <details><summary>What are the included active hours?</summary><p>Every plan includes 60 active hours per month. Usage beyond that is billed at US$ 0.35/hour, capped at +50% of your monthly plan, and we give you a heads-up at 80% of the included hours. Usage tracking and invoicing are handled with our team's assistance.</p></details>
-<details><summary>How much is integration?</summary><p>Integration is included for systems built by us. For an existing system, the one-time integration fee is R$ 349 — or R$ 175 on the Performance plan — including data migration and testing before the switch.</p></details>
+<details><summary>Can I change plans later?</summary><p>Yes. Upgrade or downgrade anytime, paying only the difference between plans.</p></details>
+<details><summary>How does support work?</summary><p>Support is fully online and virtual, through your registered email. Anything beyond the database, we talk through there.</p></details>
 <details><summary>What happens if the database goes down?</summary><p>Your automatic reserve copy keeps your data reachable while the main database recovers, and daily backups with 7-day retention protect you against data loss.</p></details>
 <details><summary>What if I want to cancel?</summary><p>Cancel anytime, with no cancellation fee. Your data remains yours — we help you export it.</p></details>
+</div>
+</section>
+
+
+<section id="support">
+<div class="eyebrow">Support</div>
+<h2 class="sec">Online support, wherever you are</h2>
+<p class="sec-sub">Our support is 100% online. Virtual assistance for setup, migration and day-to-day questions about your database — no phone queues, no in-person visits. Everything is handled remotely, and updates about your account arrive at your registered email.</p>
+<div class="grid">
+<div class="card"><h3>Virtual assistance</h3><p>Setup and migration are guided remotely by our team, with testing before the switch.</p></div>
+<div class="card"><h3>Help center</h3><p>Answers about plans, billing, backups and cancellation are in the <a href="#faq" style="color:var(--acc)">FAQ</a> above.</p></div>
+<div class="card"><h3>Account updates by email</h3><p>Invoices and usage heads-ups are sent to the email you register when subscribing.</p></div>
 </div>
 </section>
 
@@ -226,7 +227,7 @@ footer{border-top:1px solid rgba(62,230,196,.12);margin-top:64px;padding:44px 0 
 <h2>Give your system a database that keeps up</h2>
 <p>Daily backups, an automatic reserve copy and capacity for your busiest day — from US$ 30/mo, cancel anytime.</p>
 <a class="btn btn-acc" href="#pricing">Choose your plan</a>
-&nbsp;<a class="btn btn-ghost" href="https://wa.me/5583993323222">Talk to our team</a>
+&nbsp;<a class="btn btn-ghost" href="#support">Online support</a>
 </div>
 
 </main>
@@ -235,7 +236,7 @@ footer{border-top:1px solid rgba(62,230,196,.12);margin-top:64px;padding:44px 0 
 <div class="foot">
 <div>
 <a class="logo" href="#top"><span class="mark">◈</span>INFRACORE</a>
-<p>Managed PostgreSQL database infrastructure for production systems — daily backups, automatic reserve copy and assisted integration.</p>
+<p>Managed PostgreSQL database infrastructure for production systems — daily backups, and an automatic reserve copy.</p>
 </div>
 <div><h4>Product</h4>
 <a href="#features">Features</a>
@@ -248,7 +249,7 @@ footer{border-top:1px solid rgba(62,230,196,.12);margin-top:64px;padding:44px 0 
 <a href="#features">Backups &amp; reserve copy</a>
 </div>
 <div><h4>Company</h4>
-<a href="https://wa.me/5583993323222">Support</a>
+<a href="#support">Online support</a>
 <a href="#top">About InfraCore</a>
 <a href="#pricing">Get started</a>
 </div>
@@ -262,8 +263,7 @@ footer{border-top:1px solid rgba(62,230,196,.12);margin-top:64px;padding:44px 0 
 <h2 style="text-align:center;margin:12px 0 4px">How would you like to subscribe?</h2>
 <p id="m-plano" style="text-align:center;color:var(--mut);line-height:1.6"></p>
 <input id="m-email" type="email" placeholder="Email for invoices">
-<a class="btn btn-acc" id="m-pix" href="#">Subscribe with Pix</a>
-<a class="btn btn-ghost" id="m-cartao" href="#">Subscribe by credit card</a>
+<a class="btn btn-acc" id="m-cartao" href="#">Subscribe by credit card</a>
 <button id="fechar">Back</button>
 </div></div>
 
@@ -299,13 +299,11 @@ function sel(i){atual=i;render()}
 var m=document.getElementById('modal');
 document.getElementById('abrir').onclick=function(){var p=PLANOS[atual];
  document.getElementById('m-plano').innerHTML='The '+p.nome+' plan · US$ '+p.usd+'/mo (≈ R$ '+p.real+')<br>Cancel anytime, no cancellation fee.';
- document.getElementById('m-pix').href=p.link;document.getElementById('m-cartao').href=p.link;
+ document.getElementById('m-cartao').href=p.link;
  m.style.display='flex'};
-document.querySelectorAll('#m-pix,#m-cartao').forEach(function(a){a.onclick=function(e){var em=document.getElementById('m-email').value.trim();if(!em||em.indexOf('@')<0){e.preventDefault();document.getElementById('m-email').focus();document.getElementById('m-email').style.borderColor='#ff9c9c'}else localStorage.setItem('infra-email-fatura',em)}});
+document.querySelectorAll('#m-cartao').forEach(function(a){a.onclick=function(e){var em=document.getElementById('m-email').value.trim();if(!em||em.indexOf('@')<0){e.preventDefault();document.getElementById('m-email').focus();document.getElementById('m-email').style.borderColor='#ff9c9c'}else localStorage.setItem('infra-email-fatura',em)}});
 document.getElementById('fechar').onclick=function(){m.style.display='none'};
 m.onclick=function(e){if(e.target===m)m.style.display='none'};
-function atualizaTotal(){var v=document.querySelector('input[name=integracao]:checked').value;document.getElementById('totalIntegracao').textContent=v=='0'?'Integration: included':'Integration: + R$ '+v+' (one-time fee)'}
-document.querySelectorAll('input[name=integracao]').forEach(function(r){r.addEventListener('change',atualizaTotal)});
 atualizaTotal();render();
 </script>
 </body>
