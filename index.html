@@ -72,6 +72,9 @@ h2.sec{text-align:center;font-size:clamp(26px,4vw,36px);margin:14px auto 10px;le
 .plano .desc{color:var(--mut);font-size:13.5px;line-height:1.55;margin-top:6px}
 .plano ul{list-style:none;margin:16px 0 0;padding:14px 0 0;border-top:1px solid rgba(238,247,244,.08);font-size:13.5px;color:var(--mut);line-height:2}
 .plano ul li::before{content:"✓ ";color:var(--acc);font-weight:900}
+.plano .extra{margin-top:14px;background:rgba(62,230,196,.1);border:1px solid rgba(62,230,196,.35);border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.55;color:#c4dcd5}
+.plano .extra b{color:var(--acc)}
+@media(max-width:560px){.detalhes{padding:22px 16px}.detalhes h3{overflow-wrap:break-word}table{font-size:12.5px;table-layout:fixed}td,th{padding:9px 5px;overflow-wrap:break-word}td:first-child,th:first-child{width:30%}}
 .detalhes{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:28px;margin-top:18px}
 .detalhes h3{margin:0 0 8px;font-size:20px}
 .detalhes p{color:#c4dcd5;line-height:1.65}
@@ -175,24 +178,28 @@ footer{border-top:1px solid rgba(62,230,196,.12);margin-top:64px;padding:44px 0 
 <h2 class="sec">Simple, predictable plans</h2>
 <p class="sec-sub">Every plan includes daily backups, the automatic reserve copy, 60 active hours per month and assisted setup. Cancel anytime.</p>
 
-<div class="planos" id="planos"></div>
+<div class="planos" id="planos">
+<button class="plano" onclick="sel(0)"><div class="nome">Essential</div><div class="valor">US$ 30<small>/mo</small></div><div class="real">≈ R$ 170/mo</div><div class="ram">1 GB dedicated RAM</div><div class="desc">For a system getting started, with light daily traffic.</div><ul><li>Daily backups, 7-day retention</li><li>Automatic reserve copy</li><li>60 active hours included</li><li>Never pauses</li></ul><div class="extra"><b>Need more than 60 hours?</b> Extra usage is paid per hour — <b>US$ 0.35/h</b>, capped at +50%, with a heads-up at 80%. No need to switch plans.</div></button>
+<button class="plano ativo" onclick="sel(1)"><span class="badge">MOST POPULAR</span><div class="nome">Professional</div><div class="valor">US$ 42<small>/mo</small></div><div class="real">≈ R$ 240/mo</div><div class="ram">2 GB dedicated RAM</div><div class="desc">For a production system with people using it every day.</div><ul><li>Daily backups, 7-day retention</li><li>Automatic reserve copy</li><li>60 active hours included</li><li>Never pauses</li></ul></button>
+<button class="plano" onclick="sel(2)"><div class="nome">Performance</div><div class="valor">US$ 62<small>/mo</small></div><div class="real">≈ R$ 350/mo</div><div class="ram">4 GB dedicated RAM</div><div class="desc">For large events and heavy usage, with top priority.</div><ul><li>Daily backups, 7-day retention</li><li>Automatic reserve copy</li><li>60 active hours included</li><li>Never pauses</li></ul></button>
+</div>
 
 <div class="detalhes">
-<h3 id="d-titulo"></h3>
-<p id="d-como"></p>
+<h3 id="d-titulo">The Professional plan — how it works</h3>
+<p id="d-como">A dedicated PostgreSQL database in São Paulo with twice the memory of Essential, daily backups, an automatic reserve copy and headroom for traffic peaks and downloads at the same time. Setup, migration and ongoing care are on us.</p>
 <div class="specs" id="d-specs"></div>
-<h3 style="font-size:16px">Free tier vs. <span id="d-nome"></span></h3>
+<h3 style="font-size:16px">Free tier vs. <span id="d-nome">Professional</span></h3>
 <table>
-<tr><th></th><th class="c">Free database</th><th class="c" style="color:var(--acc)" id="d-nome2"></th></tr>
-<tr><td>Memory</td><td class="c dim">Minimal, shared</td><td class="c"><b id="d-ram"></b></td></tr>
-<tr><td>At peak traffic</td><td class="c dim">Throttles and goes down</td><td class="c"><b id="d-pico"></b></td></tr>
+<tr><th></th><th class="c">Free database</th><th class="c" style="color:var(--acc)" id="d-nome2">Professional</th></tr>
+<tr><td>Memory</td><td class="c dim">Minimal, shared</td><td class="c"><b id="d-ram">2 GB dedicated RAM</b></td></tr>
+<tr><td>At peak traffic</td><td class="c dim">Throttles and goes down</td><td class="c"><b id="d-pico">Handles the peak</b></td></tr>
 <tr><td>Pauses when idle</td><td class="c dim">Pauses on its own</td><td class="c"><b>Never pauses</b></td></tr>
 <tr><td>Backups</td><td class="c dim">None</td><td class="c"><b>Daily, 7-day retention</b></td></tr>
 <tr><td>Reserve copy</td><td class="c dim">None</td><td class="c"><b>Automatic</b></td></tr>
 <tr><td>Included active hours</td><td class="c dim">—</td><td class="c"><b>60 h/mo</b></td></tr>
 <tr><td>Overage</td><td class="c dim">—</td><td class="c"><b>US$ 0.35/h, capped at +50%</b></td></tr>
 </table>
-<button class="btn btn-acc btn-full" id="abrir">Subscribe now</button>
+<button class="btn btn-acc btn-full" id="abrir">Subscribe to Professional — US$ 42/mo</button>
 </div>
 
 <p class="nota">A detailed invoice is sent to your registered email on the billing date. One monthly charge by credit card, with 60 active hours included. Usage beyond the included hours is billed at US$ 0.35/hour, capped at +50% of your monthly plan, with a heads-up when you reach 80% of the included hours. Cancel anytime, no cancellation fee. Usage tracking and invoicing are handled with our team's assistance.</p>
@@ -270,7 +277,7 @@ footer{border-top:1px solid rgba(62,230,196,.12);margin-top:64px;padding:44px 0 
 <script>
 var PLANOS=[
 {nome:'Essential',usd:30,real:170,ram:'1 GB dedicated RAM',desc:'For a system getting started, with light daily traffic.',link:'https://www.mercadopago.com.br/subscriptions/checkout?preapproval_plan_id=6d0354a1cdc84585a06961c4ed56b8af',
- como:'Your system runs on a dedicated PostgreSQL database in a São Paulo datacenter, with daily backups and an automatic reserve copy kept outside the main database. Setup and migration are on us.',
+ como:'Your system runs on a dedicated PostgreSQL database in a São Paulo datacenter, with daily backups and an automatic reserve copy kept outside the main database. Setup and migration are on us. It includes 60 active hours per month — and if you ever need more, extra usage is simply paid per hour at US$ 0.35/h, capped at +50% of the plan, with a heads-up at 80% of the included hours. No need to switch plans.',
  specs:[['1 GB dedicated RAM','Memory for your system'],['Daily backups','7-day retention'],['Automatic reserve copy','Your data, always reachable'],['Never pauses','Always on']],
  pico:'Handles everyday load'},
 {nome:'Professional',usd:42,real:240,ram:'2 GB dedicated RAM',desc:'For a production system with people using it every day.',link:'https://mpago.la/1fLodmC',badge:'MOST POPULAR',
@@ -284,7 +291,7 @@ var PLANOS=[
 var atual=1;
 function render(){
  document.getElementById('planos').innerHTML=PLANOS.map(function(p,i){
-  return '<button class="plano'+(i===atual?' ativo':'')+'" onclick="sel('+i+')">'+(p.badge?'<span class="badge">'+p.badge+'</span>':'')+'<div class="nome">'+p.nome+'</div><div class="valor">US$ '+p.usd+'<small>/mo</small></div><div class="real">≈ R$ '+p.real+'/mo</div><div class="ram">'+p.ram+'</div><div class="desc">'+p.desc+'</div><ul><li>Daily backups, 7-day retention</li><li>Automatic reserve copy</li><li>60 active hours included</li><li>Never pauses</li></ul></button>'}).join('');
+  return '<button class="plano'+(i===atual?' ativo':'')+'" onclick="sel('+i+')">'+(p.badge?'<span class="badge">'+p.badge+'</span>':'')+'<div class="nome">'+p.nome+'</div><div class="valor">US$ '+p.usd+'<small>/mo</small></div><div class="real">≈ R$ '+p.real+'/mo</div><div class="ram">'+p.ram+'</div><div class="desc">'+p.desc+'</div><ul><li>Daily backups, 7-day retention</li><li>Automatic reserve copy</li><li>60 active hours included</li><li>Never pauses</li></ul>'+(i===0?'<div class="extra"><b>Need more than 60 hours?</b> Extra usage is paid per hour — <b>US$ 0.35/h</b>, capped at +50%, with a heads-up at 80%. No need to switch plans.</div>':'')+'</button>'}).join('');
  var p=PLANOS[atual];
  document.getElementById('d-titulo').textContent='The '+p.nome+' plan — how it works';
  document.getElementById('d-como').textContent=p.como;
@@ -304,7 +311,7 @@ document.getElementById('abrir').onclick=function(){var p=PLANOS[atual];
 document.querySelectorAll('#m-cartao').forEach(function(a){a.onclick=function(e){var em=document.getElementById('m-email').value.trim();if(!em||em.indexOf('@')<0){e.preventDefault();document.getElementById('m-email').focus();document.getElementById('m-email').style.borderColor='#ff9c9c'}else localStorage.setItem('infra-email-fatura',em)}});
 document.getElementById('fechar').onclick=function(){m.style.display='none'};
 m.onclick=function(e){if(e.target===m)m.style.display='none'};
-atualizaTotal();render();
+render();
 </script>
 </body>
 </html>
